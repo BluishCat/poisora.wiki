@@ -1,6 +1,6 @@
-# Bluesky BC Client (TweenBS) Wiki
+# Poisora Wiki
 
-Bluesky の Windows 向けデスクトップクライアントです。
+Bluesky の Windows 向けデスクトップクライアントです（v0.3.0 までの名前は「Bluesky BC Client」）。
 パソコンの広い画面を活かして、タイムラインや画像を快適に閲覧・投稿できます。
 
 ## はじめての方へ
@@ -8,6 +8,8 @@ Bluesky の Windows 向けデスクトップクライアントです。
 1. [[インストールと更新]] — ダウンロードして起動するまで
 2. [[ログインとアカウント]] — アプリパスワードでログインする
 3. [[画面の見方]] — 各エリアの役割
+
+macOS / Linux で使いたい方は [[macOS と Linux]] を参照してください（非公式・動作未確認）。
 
 ## 使い方
 
@@ -34,5 +36,5 @@ Bluesky の Windows 向けデスクトップクライアントです。
 
 ## リンク
 
-* [最新リリース](https://github.com/BluishCat/blueskybcclient/releases/latest)
-* [不具合報告・要望（Issues）](https://github.com/BluishCat/blueskybcclient/issues)
+* [最新リリース](https://github.com/BluishCat/poisora/releases/latest)
+* [不具合報告・要望（Issues）](https://github.com/BluishCat/poisora/issues)
